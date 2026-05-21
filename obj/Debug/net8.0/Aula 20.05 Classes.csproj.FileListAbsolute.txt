@@ -1,0 +1,14 @@
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\bin\Debug\net8.0\Aula 20.05 Classes.exe
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\bin\Debug\net8.0\Aula 20.05 Classes.deps.json
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\bin\Debug\net8.0\Aula 20.05 Classes.runtimeconfig.json
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\bin\Debug\net8.0\Aula 20.05 Classes.dll
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\bin\Debug\net8.0\Aula 20.05 Classes.pdb
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.AssemblyInfoInputs.cache
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.AssemblyInfo.cs
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.csproj.CoreCompileInputs.cache
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.dll
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\refint\Aula 20.05 Classes.dll
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.pdb
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\Aula 20.05 Classes.genruntimeconfig.cache
+C:\Users\486505624\Documents\Aulas-2026\Maio\Aula 20.05 Classes\obj\Debug\net8.0\ref\Aula 20.05 Classes.dll
